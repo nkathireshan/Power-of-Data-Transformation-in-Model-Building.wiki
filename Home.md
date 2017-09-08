@@ -23,14 +23,14 @@ In this example that we have taken, we are going to calculate the Response rate 
     a	w	1
     b	z	0
 
-Grouping the above data as:
-    Combination	Response
-    aw		1
-    bx		1
-    bz		0
-    aw		0
-    aw          1
-    bz		0
+    Grouping the above data as:
+    Combination	    Response
+    aw	     	      1
+    bx	     	      1
+    bz	     	      0
+    aw	     	      0
+    aw	     	      1
+    bz	     	      0
 
 Response Rate Calculation:
 Lets consider the Response Value 1 as True and 0 as False for understanding:
