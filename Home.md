@@ -39,4 +39,4 @@ aw	  2	  1	    3		    0.666666667		    0.333333333
 bx	  1	  0	    1		    1		    	    0
 bz	  0	  2	    2		    0		    	    1
 
-Once arriving at 
+Once arriving at the response rate, we can directly use the newly created response rate columns for model building, and it does the Magic!
