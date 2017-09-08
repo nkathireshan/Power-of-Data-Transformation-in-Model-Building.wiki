@@ -1,12 +1,10 @@
-The Power of Data Transformation in Model Building !
+# The Power of Data Transformation in Model Building !
 
-For any Data Science Project, out of the total time spent for the project, most part of the time will be spent for pre-processing, includes, Data extraction, Data Cleaning, Data Formating, New Features Extraction, Data Transformation -
- Normalization, distance matrix, Using frequency or response rate, converting Categorical variable to number, Convert numeric bins to number, Dummy-Fying , Clustering etc..,
+ As most of us know that, for any Data Science Project, out of the total time spent for the project, most part will be spent on pre model building stage or pre-processing stage; which includes, Data extraction, Data Cleaning, Data Formating, New Features Extraction, Data Transformation such as Normalization, distance matrix, frequency or response rate, converting Categorical variable to number, Binning , Dummy-Fying , Clustering etc..,
 
-In this Post we are going to focus mainly about the Response rate calculation and its help in model improvisation.
+In this Post we are going to focus mainly about the Data transformation using Response rate calculation and how its help in model improvisation.
 
-
-What is Response Rate ?
+### Well What is Response Rate ?
 
 In survey research, Response rate, also known as Completion rate or Return rate, is the number of people who answered the survey divided by the number of people in the sample. It is usually expressed in the form of a percentage (Value between 0 to 1).
 
